@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Салон мебели — Многоуровневое меню</title>
+    <style>
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .furniture-menu {
+            width: 200px;
+            font-family: sans-serif;
+            font-size: 14px;
+        }
+
+        .furniture-menu li {
+            position: relative;
+        }
+
+        .furniture-menu a {
+            display: block;
+            padding: 10px 15px;
+            background-color: #eee;
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .furniture-menu li:hover > a {
+            background-color: #c7a783;
+            color: #fff;
+        }
+
+        .furniture-menu ul {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%;
+            width: 200px;
+        }
+
+        .furniture-menu li:hover > ul {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="furniture-menu">
+        <li><a href="#">Главная</a></li>
+
+        <li>
+            <a href="#">Каталог мебели ▸</a>
+            <ul>
+                <li><a href="#">Мягкая мебель</a></li>
+                <li><a href="#">Корпусная мебель</a></li>
+                <li><a href="#">Кухонные гарнитуры</a></li>
+                <li><a href="#">Столы и стулья</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Мебель по комнатам ▸</a>
+            <ul>
+                <li><a href="#">Гостиная</a></li>
+                <li>
+                    <a href="#">Спальня ▸</a>
+                    <ul>
+                        <li><a href="#">Кровати</a></li>
+                        <li><a href="#">Матрасы</a></li>
+                        <li><a href="#">Шкафы-купе</a></li>
+                        <li><a href="#">Прикроватные тумбы</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Прихожая</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Акции и скидки</a></li>
+        <li><a href="#">Контакты</a></li>
+    </ul>
+
+</body>
+</html>
