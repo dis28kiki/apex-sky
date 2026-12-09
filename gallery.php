@@ -26,8 +26,8 @@
                 <ul class="nav-links" id="nav-menu">
                   <li><a href="events.html">Выезды</a></li>
                   <li><a href="gallery.html">Кадры</a></li>
-                  <li><a href="index.html#join">О клубе</a></li>
-                  <li class="mobile-only-cta"><a href="index.html#join" class="btn btn-primary">Вступить в клуб</a></li>
+                  <li><a href="index.php#join">О клубе</a></li>
+                  <li class="mobile-only-cta"><a href="index.php#join" class="btn btn-primary">Вступить в клуб</a></li>
                 </ul>
 
                 <div class="nav-right">

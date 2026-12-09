@@ -2097,3 +2097,222 @@ footer {
     font-size: 0.98rem;
   }
 }
+
+/* =========================================
+   СТИЛИ ДЛЯ ЗАДАНИЙ 2, 3 И 4 (PHP-БЛОКИ)
+   ========================================= */
+
+/* Блок контактов (Задание 2) */
+#contacts {
+  padding: 60px 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.contact-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.contact-value {
+  font-size: 0.95rem;
+  color: var(--text);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.contact-value a:hover {
+  color: var(--accent);
+}
+
+/* Блок карточки и расчета (Задания 3 и 4) */
+#expedition-calc {
+  padding: 70px 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.calc-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.php-subject-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.subject-img-wrap {
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.subject-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.subject-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.subject-body h3 {
+  font-size: 1.25rem;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.subject-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.subject-extra {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--accent);
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+/* Блок расчета */
+.php-calc-box {
+  background: linear-gradient(135deg, rgba(22, 28, 45, 0.9) 0%, rgba(13, 17, 28, 0.9) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: var(--radius);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.php-calc-box h3 {
+  font-size: 1.2rem;
+  color: var(--text);
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.calc-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  gap: 12px;
+}
+
+.calc-row strong {
+  color: var(--text);
+  font-family: 'Space Mono', monospace;
+  white-space: nowrap;
+}
+
+.calc-row.intermediate strong {
+  color: var(--accent);
+}
+
+.calc-divider {
+  height: 1px;
+  background: var(--card-border);
+  margin: 8px 0;
+}
+
+.calc-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 8px;
+}
+
+.calc-total span:first-child {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.total-sum {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #34d399;
+}
+
+@media (max-width: 900px) {
+  .contacts-grid,
+  .calc-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Блок условий оплаты (Задание 5) */
+.payment-terms-box {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--card-border);
+}
+
+.payment-terms-box h4 {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-bottom: 12px;
+  letter-spacing: 0.04em;
+}
+
+/* Временный блок диагностики (Задание 6) */
+.debug-pre {
+  background: #06090f;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 30px 0 50px;
+  color: #34d399;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  overflow-x: auto;
+}
